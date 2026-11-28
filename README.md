@@ -8,7 +8,7 @@ These projects show how I work: start with a business question, use real data, a
 
 | Project | What it shows |
 |---|---|
-| [**Power BI: Forecast vs Actual**](https://github.com/rilozano2/powerbi-forecast-vs-actual) | Driver-based forecasts for 15 public companies, graded against SEC filings. Every operating income miss is split into revenue, gross margin and opex effects. Includes a variance bridge, accuracy heatmap and scenario planner. *Python, Power BI, DAX* |
+| [**Power BI: Forecast vs Actual**](https://github.com/rilozano2/powerbi-forecast-vs-actual) | Driver-based forecasts for 15 public companies, graded against SEC filings. Every operating income miss is split into revenue, gross margin and opex effects. Includes a variance bridge, rolling reforecasts (budget, 3+9, 6+6, 9+3) and a scenario planner. *Python, Power BI, DAX* |
 | [**GLAZ Markets**](https://github.com/rilozano2/GlazMarkets) | A real-time financial research platform I built and ran solo. It turned 100+ SEC, newswire and macro sources into AI summaries in under 15 seconds. I lifted event coverage from 60% to 89%, then wound it down when the unit economics didn't close. *TypeScript, PostgreSQL, Claude API* |
 | [**Market Desk**](https://github.com/rilozano2/market-desk) | A one-page daily market dashboard: briefing, options activity and implied volatility, volatility term structure, SEC filings and insider trades. *Next.js, TypeScript* |
 
